@@ -59,3 +59,43 @@ p {
   font-size: 1.125rem;
   line-height: 1.6;
 }
+
+.message {
+  margin-top: 24px;
+  color: #1f2328;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.button,
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin-top: 28px;
+  padding: 0 18px;
+  border: 1px solid #1f2328;
+  border-radius: 6px;
+  background: #1f2328;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button {
+  margin-top: 0;
+}
+
+.button:hover,
+button:hover {
+  background: #3b434d;
+}
